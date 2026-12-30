@@ -1,0 +1,11 @@
+{
+  "id": "SplashNoOsty",
+  "name": "Splash No Osty (Prediction-Compatible) · 飞溅去除奥提斯卡（预测兼容）",
+  "author": "tylvn",
+  "version": "1.0.0",
+  "description": "Stops Splash from generating the 12 Osty-dependent attack cards while keeping RandomForeseer's Splash RNG prediction exactly accurate (identical card pool and identical CombatCardGeneration shuffle consumption). Standalone; no framework dependency.",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "min_game_version": "0.115.0"
+}
