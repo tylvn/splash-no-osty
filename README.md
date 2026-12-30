@@ -42,7 +42,7 @@ Implementation details:
 2. Place them in `<Slay the Spire 2>/mods/SplashNoOsty/`.
 3. Enable **Splash No Osty (Prediction-Compatible)** in the in-game Mod menu and restart.
 
-Alternatively subscribe to the [Steam Workshop release](https://steamcommunity.com/sharedfiles/filedetails/?id=TBD).
+Alternatively subscribe to the [Steam Workshop release](https://steamcommunity.com/sharedfiles/filedetails/?id=3866717582).
 
 ## Build from source
 

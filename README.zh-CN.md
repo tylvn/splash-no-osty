@@ -42,7 +42,7 @@ English: [README.md](README.md)
 2. 放入 `<Slay the Spire 2>/mods/SplashNoOsty/` 目录。
 3. 在游戏内 Mod 菜单启用 **Splash No Osty (Prediction-Compatible)** 并重启。
 
-也可订阅 [Steam 创意工坊版本](https://steamcommunity.com/sharedfiles/filedetails/?id=TBD)。
+也可订阅 [Steam 创意工坊版本](https://steamcommunity.com/sharedfiles/filedetails/?id=3866717582)。
 
 ## 从源码构建
 
